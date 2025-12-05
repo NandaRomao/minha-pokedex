@@ -1,0 +1,121 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #ff0000;
+}
+
+.pokedex {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.pokemon-card {
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+.pokemon-card img {
+    width: 100px;
+    height: 100px;
+}
+
+#loadMoreButton {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 24px;
+    background: #ff0000;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#loadMoreButton:hover {
+    background: #cc0000;
+}
+
+/* Cores de fundo por tipo */
+.normal { background-color: #A8A878; }
+.fire { background-color: #F08030; }
+.water { background-color: #6890F0; }
+.electric { background-color: #F8D030; }
+.grass { background-color: #78C850; }
+.ice { background-color: #98D8D8; }
+.fighting { background-color: #C03028; }
+.poison { background-color: #A040A0; }
+.ground { background-color: #E0C068; }
+.flying { background-color: #A890F0; }
+.psychic { background-color: #F85888; }
+.bug { background-color: #A8B820; }
+.rock { background-color: #B8A038; }
+.ghost { background-color: #705898; }
+.dragon { background-color: #7038F8; }
+.dark { background-color: #705848; }
+.steel { background-color: #B8B8D0; }
+.fairy { background-color: #EE99AC; }
+
+/* Estilo para os badges de tipo */
+.types {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin: 10px 0;
+    flex-wrap: wrap;
+}
+
+.type {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    color: white;
+    text-transform: capitalize;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Cores dos badges (mais escuras) */
+.type.normal { background-color: #8A8A59; }
+.type.fire { background-color: #D06020; }
+.type.water { background-color: #5070D0; }
+.type.electric { background-color: #D8B820; }
+.type.grass { background-color: #58A838; }
+.type.ice { background-color: #78B8B8; }
+.type.fighting { background-color: #A02020; }
+.type.poison { background-color: #803080; }
+.type.ground { background-color: #C0A050; }
+.type.flying { background-color: #8870D0; }
+.type.psychic { background-color: #D83868; }
+.type.bug { background-color: #889818; }
+.type.rock { background-color: #988020; }
+.type.ghost { background-color: #504070; }
+.type.dragon { background-color: #5020D0; }
+.type.dark { background-color: #504030; }
+.type.steel { background-color: #9898B0; }
+.type.fairy { background-color: #D0798C; }
+
+/* Estilo do número */
+.number {
+    font-weight: bold;
+    color: white;
+    margin-top: 5px;
+    font-size: 14px;
+}
